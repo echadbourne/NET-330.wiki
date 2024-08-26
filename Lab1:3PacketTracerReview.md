@@ -27,3 +27,7 @@ After running `show run`
 I then configured the laptop with IP 192.168.1.15 and the server with 192.168.3.15 and each of their appropriate default gateways and pinged across the network
 
 ![image](https://github.com/user-attachments/assets/88d0fe39-7328-47a2-8f8e-c124519f7f0c)
+
+Saving running config for router:`Router#copy running-config startup-config`
+
+OR in config tab, Save NVRAM
