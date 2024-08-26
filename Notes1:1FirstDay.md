@@ -15,3 +15,7 @@
  - aol.com - domain (email server - translates to an IP address)
 
 `aol.com` would be an mx (mail exchange) record in this case
+
+## OSI Model
+ - Open Systems Interconnection (OSI) is a network protocol framework that uses 7 layers
+ - The 7 layers define the different stages of a network
