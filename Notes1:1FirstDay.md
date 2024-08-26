@@ -1,10 +1,14 @@
 ## Sending a Letter vs Sending a Packet
 | Letter | Packet |
 | --- | --- |
-| Look up recipient address | DNS - Domain Name Service |
-| Put in addressed envelope | [] |
-| Put letter in mailbox | [] |
-| Mail carrier picks up letter and takes it to local post office | [] |
+| Look up recipient address - Phone Book | DNS - Domain Name Service |
+| Put in addressed envelope | Add "headers" to data (encapsulate) |
+| Put letter in mailbox | Send packet to Network Interface Controller (NIC) |
+| Mail carrier picks up letter and takes it to local post office | Send packet to the Default Gateway (LAN router) |
+| Post office sorts and sends to next PO facility | Router sends packet to next router |
+| How does PO know where to send next? - Use "routing lists" | Use "routing table" of IP networks |
+| Ends up at local PO of recipient | Ends up at local router of recipient |
+| Mail carrier delivers to recipient using street address | Router and switches send to recipient |
 
 `grandma@aol.com`
  - grandma - mailbox
