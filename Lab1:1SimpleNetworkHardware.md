@@ -26,5 +26,7 @@ Same was done for 0/0, both configurations can be seen below
 Set up the IP addresses for each device
  - Use Advanced Network config on the Kali to set up the end devices... (192.168.3.15 for Foster, 192.168.1.15 for Skiff)
 
-Ping from Foster to Skiff
+Ping from Foster to Default Gateway and Foster to Skiff
+
+<img width="462" alt="Screenshot 2024-08-26 at 3 33 36 PM" src="https://github.com/user-attachments/assets/c16575aa-8b15-48f0-8e0f-5d600a5f3ab3">
 
