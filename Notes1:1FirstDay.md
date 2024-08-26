@@ -8,7 +8,7 @@
 | Post office sorts and sends to next PO facility | Router sends packet to next router |
 | How does PO know where to send next? - Use "routing lists" | Use "routing table" of IP networks |
 | Ends up at local PO of recipient | Ends up at local router of recipient |
-| Mail carrier delivers to recipient using street address | Router and switches send to recipient using host part of IP and MAC address |
+| Mail carrier delivers to recipient using street address | Router and switches send to recipient using host part of IP and MAC address (ARP for MAC address) |
 
 `grandma@aol.com`
  - grandma - mailbox
