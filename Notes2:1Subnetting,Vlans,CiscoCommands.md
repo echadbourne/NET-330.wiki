@@ -90,3 +90,17 @@ Traffic cannot pass directly between different VLANs
 To send packets between VLANs, a router or layer 3 switch is required
 
 VLANs are often associated with specific IP subnets
+
+## Configuring VLANs
+
+Define the necessary VLANs on each switch
+ - Choose a unique VLAN ID for each VLAN
+ - ID must be consistent across all switches involved
+
+Configure the ports on each switch - 2 possible options
+ - Access Ports: Can only be assigned to/carry traffic from a single VLAN - Used to connect end devices to a switch
+ - Trunk Ports: Carry traffic from multiple VLANs - used to connect switches - will "tag" packets with the proper VLAN ID
+
+VLANs are an implementation of VLSM
+ - Once you've subnetted your oganization, the subnetting scheme has to be carried out on the physical infrastructure
+ - When subnets occupy the same physical space, we can use VLANs to keep devices on separate networks, even though they are next to each other physically
