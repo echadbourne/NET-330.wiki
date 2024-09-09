@@ -1,0 +1,15 @@
+## Setting up the switch
+
+Plug in the console cable to the computer you are using to set it up, use the following configuration in Putty:
+Serial Line to Connect: COM port from earlier
+* Bits per sec: 9600
+* Data buts: 8
+* Parity: none
+* Stop bits: 1
+* Flow control: none
+
+Do initial setup of the router:
+ - `en`
+ - `conf t`
+ - `int Fa 1/0` - set up this interface for Foster (`ip addr 192.168.3.1 255.255.255.0`)
+ - `int Fa 0/0` - Set this one up for Skiff (`ip addr 192.168.1.1 255.255.255.0`)
