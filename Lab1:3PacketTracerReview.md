@@ -8,7 +8,7 @@ I connected the devices as shown in the photo, then did this to set up each of t
 
 `Router (config)#int Fa0/0`
 
-`Router (config-if)#ip address 192.168.1.1 255.255.255.0'
+`Router (config-if)#ip address 192.168.1.1 255.255.255.0`
 
 `Router (config-if)#no shut`
 
@@ -16,7 +16,7 @@ I connected the devices as shown in the photo, then did this to set up each of t
 
 `Router (config)#int Fa0/1`
 
-`Router (config-if)#ip address 192.168.3.1 255.255.255.0'
+`Router (config-if)#ip address 192.168.3.1 255.255.255.0`
 
 `Router (config-if)#no shut`
 
