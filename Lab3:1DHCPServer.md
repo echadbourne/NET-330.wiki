@@ -13,3 +13,11 @@ Do initial setup of the router:
  - `conf t`
  - `int Fa 1/0` - set up this interface for Foster (`ip addr 192.168.3.1 255.255.255.0`)
  - `int Fa 0/0` - Set this one up for Skiff (`ip addr 192.168.1.1 255.255.255.0`)
+
+![image](https://github.com/user-attachments/assets/1665667e-fd00-46d4-84a8-9e03a0046ef5)
+
+![image](https://github.com/user-attachments/assets/3caabb37-3ec9-450f-9ac9-1d5adc3809ef)
+
+On the Foster network:
+ - `ip helper-address 192.168.1.104`
+
