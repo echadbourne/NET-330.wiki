@@ -8,4 +8,6 @@ To fix this, I went into the interface and used `no switchport` to declare the i
 
 ![image](https://github.com/user-attachments/assets/e2d56d7d-5792-4498-9788-6d98ad67739b)
 
-I also made sure to enable the VLAN 1 interface with 
+I also made sure to enable the VLAN 1 interface by going into the interface (`int vlan 1`) and turning it on (`no shut`)
+
+
