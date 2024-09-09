@@ -21,3 +21,6 @@ Do initial setup of the router:
 On the Foster network:
  - `ip helper-address 192.168.1.104`
 
+![image](https://github.com/user-attachments/assets/343c6fc7-ba67-4d97-a62a-26ea865eafe9)
+
+
