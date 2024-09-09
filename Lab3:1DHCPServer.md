@@ -23,4 +23,16 @@ On the Foster network:
 
 ![image](https://github.com/user-attachments/assets/343c6fc7-ba67-4d97-a62a-26ea865eafe9)
 
+## Setting up DHCP
 
+ - Start with a `sudo apt update`
+ - Install isc DHCP with `sudo apt install isc-dhcp-server`
+
+Assign a manual IP, and use `ip addr` to check that the manual assignment is working
+
+Configure the DHCP server with the following:
+
+![image](https://github.com/user-attachments/assets/f4c5ceab-3ca7-438a-9d6c-8f204988d4e3)
+
+Start the DHCP server with `sudo systemctl start isc-dhcp-server`
+ - You can check status and stop with this command too, by replacing "start" with "restart," "stop," or "status"
