@@ -16,10 +16,8 @@ Set the following ip addresses for each vlan:
  - `int vlan 410` > `ip address 192.168.41.1 255.255.255.0`
 
 Set the trunk ports:
- - `int ga4/0/45`
- - `switchport trunk encapsulation dot1q`
- - `int ga4/0/47` 
- - `switchport trunk encapsulation dot1q`
+ - `int ga4/0/45` > `switchport mode trunk` > `switchport trunk encapsulation dot1q`
+ - `int ga4/0/47` > `switchport mode trunk` > `switchport trunk encapsulation dot1q`
 
 Save the configuration: `#copy run start`
 
