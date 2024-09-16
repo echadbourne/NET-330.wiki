@@ -1,3 +1,5 @@
+## Consoling into the router
+
 Connect the router to the computer after powering it on. To access the router:
  - Open Device Manager, check the ports section to see what COM port it is using
 
