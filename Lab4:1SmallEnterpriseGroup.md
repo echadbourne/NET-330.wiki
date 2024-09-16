@@ -1,4 +1,4 @@
-For consoling into a switch, refer to 
+> To console into the switch, refer to the instructions [here](https://github.com/echadbourne/NET-330/wiki/Lab1:1SimpleNetworkHardware#consoling-into-the-router)
 
 ## Multilayer switch config
 
