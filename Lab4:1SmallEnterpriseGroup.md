@@ -41,7 +41,7 @@ Configure vlans with their proper name
 
 Configure port 19 as a trunk port
 
-`int gi1/0/19` > `switchport trunk encapsulation dot1q`
+`int gi1/0/19` > `switchport mode trunk` > `switchport trunk encapsulation dot1q`
 
 Configure the access ports for the proper vlan
 
@@ -63,7 +63,7 @@ Configure vlans with their proper name
 
 Configure port 19 as a trunk port
 
-`int gi1/0/19` > `switchport trunk encapsulation dot1q`
+`int gi1/0/19` > `switchport mode trunk` > `switchport trunk encapsulation dot1q`
 
 Configure the access ports for the proper vlan
 
@@ -71,4 +71,4 @@ Configure the access ports for the proper vlan
 
 ## Troubleshooting
 
-[]
+We ran into some problems with the end devices connecting to the router, turns out we had not configured the trunk ports AS trunk ports with `switchport mode trunk`, once we did that everything worked properly. 
