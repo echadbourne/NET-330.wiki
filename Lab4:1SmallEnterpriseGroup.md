@@ -1,3 +1,5 @@
+For consoling into a switch, refer to 
+
 ## Multilayer switch config
 
 To reset a switch's configuration:
