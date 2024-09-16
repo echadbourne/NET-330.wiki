@@ -43,6 +43,10 @@ Configure port 19 as a trunk port
 
 `int gi1/0/19` > `switchport trunk encapsulation dot1q`
 
+Configure the access ports for the proper vlan
+
+`int gi1/0/1` > `switchport access vlan 400`
+
 ### Admin switch
 
 > This is basically the same as the clinic switch but with changed names
@@ -60,3 +64,7 @@ Configure vlans with their proper name
 Configure port 19 as a trunk port
 
 `int gi1/0/19` > `switchport trunk encapsulation dot1q`
+
+Configure the access ports for the proper vlan
+
+`int gi2/0/1` > `switchport access vlan 410`
