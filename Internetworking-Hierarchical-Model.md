@@ -21,6 +21,8 @@ Hierarchical Internetworking Model: Multi-tier architecture divides enterprise n
  - Distribution: Smart! (Routing/layer 3)
  - Access (or Edge) layer: Wireless APs and Switches, Access VLANs
 
+## Layers
+
 ### Access (Edge) Layer
  - End stations and servers connect to the enterprise at the access layer
  - Access layer devices are usually commodity **switching platforms (aka switches and wireless access points)**
