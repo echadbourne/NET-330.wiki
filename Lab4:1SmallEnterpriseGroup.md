@@ -25,6 +25,8 @@ Save the configuration: `#copy run start`
 
 <img width="630" alt="Screenshot 2024-09-16 at 2 42 41 PM" src="https://github.com/user-attachments/assets/eda45976-0303-4e0b-95cc-6b9af9b0f6e8">
 
+*Make sure all interfaces, vlan or otherwise, are running with `no shut`
+
 ## Configure Edge Switches
 
 ### Clinic switch
@@ -68,3 +70,7 @@ Configure port 19 as a trunk port
 Configure the access ports for the proper vlan
 
 `int gi2/0/1` > `switchport access vlan 410`
+
+## Troubleshooting
+
+[]
