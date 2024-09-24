@@ -29,3 +29,4 @@ I then did a `copy run start` to save the configuration on the switch before mov
 Add all the vlans: `vlan [#]` > `name [name]`
 
 Configure the two trunk ports (refer to the above)
+ - Did not need to do encapsulation, I believe that is only for routing.
