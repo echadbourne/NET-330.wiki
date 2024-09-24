@@ -24,9 +24,14 @@ Here's what it looked like
 
 I then did a `copy run start` to save the configuration on the switch before moving on
 
-## East Core Switch
+## North Core Switch
 
 Add all the vlans: `vlan [#]` > `name [name]`
 
 Configure the two trunk ports (refer to the above)
  - Did not need to do encapsulation, I believe that is only for routing.
+
+## North Edge Switch
+
+Configure the trunk ports as seen above, then configure 6 ports for Office, 6 ports for Clinic, and 4 ports for Visitor
+ - Can do this with int range: `int range Fa0/4-9` > `switchport access vlan 30`
