@@ -1,3 +1,5 @@
+## Multilayer Switch
+
 Start by enabling routing on the switch with `ip routing`
 
 Add VLANs using the configuration tab:
@@ -21,3 +23,9 @@ Here's what it looked like
 ![image](https://github.com/user-attachments/assets/b2edbfd8-513e-454a-a82c-f41f97adbbf7)
 
 I then did a `copy run start` to save the configuration on the switch before moving on
+
+## East Core Switch
+
+Add all the vlans: `vlan [#]` > `name [name]`
+
+Configure the two trunk ports (refer to the above)
