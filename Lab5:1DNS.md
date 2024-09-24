@@ -41,3 +41,5 @@ Configure the trunk ports as seen above, then configure 6 ports for Office, 6 po
 Configure the server pools as shown:
 
 ![image](https://github.com/user-attachments/assets/4ec70951-80eb-4c34-be5a-9a887816db0f)
+
+I then went to the multilayer switch and set the helper address for all the vlans to that of the dhcp server
