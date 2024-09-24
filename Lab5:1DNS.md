@@ -6,3 +6,7 @@ Add VLANs using the configuration tab:
  - 30 - Clinic
  - 40 - Visitor
  - 50 - Counseling
+
+I configured all of the vlan interfaces with their appropriate gateway addresses according to my table:
+ - `int vlan [#]`
+ - `ip addr [ip] [mask]`
