@@ -1,3 +1,5 @@
+> After completing this lab I realized what I did wrong in the last lab. I got a bit confused with configuring an physical interface as a default gateway rather than a vlan, so I think I know what went wrong there. This one worked much better once I got past that weirdness and just made sure to set up the vlans properly
+
 ## Multilayer Switch
 
 Start by enabling routing on the switch with `ip routing`
