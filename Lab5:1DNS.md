@@ -1,0 +1,1 @@
+Start by enabling routing on the switch with `ip routing`
