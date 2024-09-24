@@ -15,3 +15,10 @@ I configured all of the vlan interfaces with their appropriate gateway addresses
 
 Next was to configure the trunk ports. I went into each of the intended trunk port interfaces, set their encapsulation, then set their mode to trunk
  - `int Fa0/1` > `switchport trunk encapsulation dot1q` > `switchport mode trunk`
+
+Here's what it looked like
+
+![image](https://github.com/user-attachments/assets/b2edbfd8-513e-454a-a82c-f41f97adbbf7)
+
+
+
