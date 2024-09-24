@@ -35,3 +35,9 @@ Configure the two trunk ports (refer to the above)
 
 Configure the trunk ports as seen above, then configure 6 ports for Office, 6 ports for Clinic, and 4 ports for Visitor
  - Can do this with int range: `int range Fa0/4-9` > `switchport access vlan 30`
+
+## DHCP
+
+Configure the server pools as shown:
+
+![image](https://github.com/user-attachments/assets/4ec70951-80eb-4c34-be5a-9a887816db0f)
