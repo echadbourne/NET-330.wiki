@@ -31,10 +31,14 @@ Add all the vlans: `vlan [#]` > `name [name]`
 Configure the two trunk ports (refer to the above)
  - Did not need to do encapsulation, I believe that is only for routing.
 
+> I copied these steps for setting up the south core switch as well
+
 ## North Edge Switch
 
 Configure the trunk ports as seen above, then configure 6 ports for Office, 6 ports for Clinic, and 4 ports for Visitor
  - Can do this with int range: `int range Fa0/4-9` > `switchport access vlan 30`
+
+> The south edge switch was set up the same way, and the Counseling Switch was set up with only vlan 50, the counseling vlan, using the same method
 
 ## DHCP
 
@@ -43,3 +47,12 @@ Configure the server pools as shown:
 ![image](https://github.com/user-attachments/assets/4ec70951-80eb-4c34-be5a-9a887816db0f)
 
 I then went to the multilayer switch and set the helper address for all the vlans to that of the dhcp server
+
+## DNS
+
+Enable DNS, add the name you want to resolve (ex ns.five.com) as the name and the ip address of the destination as shown:
+
+![image](https://github.com/user-attachments/assets/a6cd2e67-cd26-4c5d-90bf-2125978f4f1f)
+
+Then in the web browser any host should be able to resolve that name to that address
+
