@@ -15,3 +15,12 @@ Create a pool called test for the single address the private network clients can
 Create an access list to define who can use the new address pool
  - `R1(config)#access-list 1 permit 192.168.0.0 0.0.0.255` - This uses wildcard subnet masks. 
 
+Link the pool and access list
+ - `R1(config)#ip nat inside source list 1 pool test overload`
+
+> This assigns the pool and access list to an interface, specifically going from inside to outside the network. This allows anything on the 192.168.0.0/24 network to use the outside address we set up earlier
+
+To verify that PAT is working, use `sh ip nat translations`
+
+![{8120E1ED-827B-4849-BC60-86DB265FCEFA}](https://github.com/user-attachments/assets/582dbeaf-565b-43da-a539-41dd651c34e3)
+
