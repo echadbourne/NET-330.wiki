@@ -41,3 +41,67 @@ Masquerading routers keep stateful translation tables of each conversation to "r
  - The translation tables are flushed after a defined period unless new traffic refreshes their state to prevent port exhaustion and free state table resources
 
 ![{13CCF656-DAF0-4886-8F25-0EAB5423BCD8}](https://github.com/user-attachments/assets/1834990f-f5f1-4680-89d4-3b2bd072271b)
+
+## Types of NAT
+
+![{FCD35718-93BB-4E20-ADD7-30C9DE432C4D}](https://github.com/user-attachments/assets/79a129fc-9e37-4a3c-8188-51e7232c83b0)
+
+## Static NAT
+
+Allows the network administrator to configure translation table entries for permanent use
+
+This feature is often referred to as port forwarding and allows traffic originating in the "outside" network to reach designated hosts in the masqueraded network
+ - Simple to configure
+ - Useful to allow access to a few servers, hosts, or applications
+ - Does not scale well - as each entry has to be manually configured
+
+## Dynamic NAT
+
+Maps unregistered private IP address to registered public IP address by selecting public IP from a pool of registered IP address
+ - Many to many mapping
+
+Used when PAT is not supported
+ - Some hardware and protocols don't support PAT
+
+Dynamic NAT has limitations
+ - Public pool is smaller than # of private IPs
+ - So a pool can get used up
+ - Clients have to wait for a public IP
+ - Also, can still use many public IPs
+
+## Port Address Translation (PAT)
+
+A common implementation of IP Masquerading NAT
+ - Permits multiple devices on a local area network (LAN) to be mapped to a single public IP address
+
+PAT devices use the Source TCP port number as a way to keep track of different sessions
+ - Usually picked randomly
+
+Our table tracks the mapping between the original IP/port and new IP/port
+
+## Configuring NAT in Cisco
+
+Define the "inside" and "outside" interfaces
+ - Typically inside is the interface connected to the Private Addresses
+ - Outside is the interface connected to the Public address
+
+`#interface serial 0/0/0`
+
+`(config-if)#ip nat outside`
+
+Set NAT Rules
+ - Static Mappings
+ - PAT Dynamic pool assignments
+
+## Wildcard Subnet Masks
+ - Yet another way to write a subnet mask
+ - Basically switch the ones and zeroes
+ 
+So:
+
+ - 255.255.255.0 (11111111.11111111.11111111.00000000)
+ - 0.0.0.255 (00000000.00000000.00000000.11111111)
+
+255.255.255.252 becomes 0.0.0.3
+
+255.255.240.0 becomes 0.0.15.255
