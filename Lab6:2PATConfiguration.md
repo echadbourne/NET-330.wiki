@@ -18,7 +18,7 @@ Create an access list to define who can use the new address pool
 Link the pool and access list
  - `R1(config)#ip nat inside source list 1 pool test overload`
 
-> This assigns the pool and access list to an interface, specifically going from inside to outside the network. This allows anything on the 192.168.0.0/24 network to use the outside address we set up earlier
+> This assigns the pool and access list to an interface, specifically going from inside to outside the network. This allows anything on the 192.168.0.0/24 network to use the outside address we set up earlier. "1" refers to the access list, "test" refers to the pool
 
 To verify that PAT is working, use `sh ip nat translations`
 
