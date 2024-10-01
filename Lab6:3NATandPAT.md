@@ -15,3 +15,7 @@ Link the access list and address pool
 Set up static NAT for the Public Server
  - `ip nat inside source static 192.168.7.2 219.93.144.2`
 
+
+`sh ip nat translations`
+
+![image](https://github.com/user-attachments/assets/f934dfca-ac88-42c2-908f-a61df533af1b)
