@@ -1,4 +1,4 @@
-##Setting up NAT
+## Setting up NAT
 
 Set up the inside and outside interfaces:
  - `int Fa0/0`
