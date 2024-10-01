@@ -10,3 +10,6 @@ And create an access list for each of the networks:
  - `access-list 1 permit 192.168.7.0 0.0.255.255` - Ireland Data Center
  - `access-list 1 permit 192.168.1.0 0.0.255.255` - Skiff
 
+Link the access list and address pool
+ - `ip nat inside source list 1 pool CC overload`
+
