@@ -8,6 +8,9 @@ Labs:
  - [[Lab 3-2 and 3-3 DHCP in Packet Tracer|Lab3:3DHCPPacketTracer]]
  - [[Lab 4-1 Small Enterprise Group|Lab4:1SmallEnterpriseGroup]]
  - [[Lab 5-1 DNS|Lab5:1DNS]]
+ - [[Lab 6-1 NAT|Lab6:1NATConfiguration]]
+ - [[Lab 6-2 PAT|Lab6:2PATConfiguration]]
+ - [[Lab 6-3 NAT and PAT|Lab6:3NATandPAT]]
 
 Class Notes:
  - [[First day notes|Notes1:1FirstDayReview]]
