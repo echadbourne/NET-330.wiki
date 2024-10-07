@@ -11,6 +11,7 @@ Labs:
  - [[Lab 6-1 NAT|Lab6:1NATConfiguration]]
  - [[Lab 6-2 PAT|Lab6:2PATConfiguration]]
  - [[Lab 6-3 NAT and PAT|Lab6:3NATandPAT]]
+ - [[Lab 7-1 Hardware Review|Lab7:HardwareReview]]
 
 Class Notes:
  - [[First day notes|Notes1:1FirstDayReview]]
