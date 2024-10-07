@@ -8,8 +8,8 @@ To reset a switch's configuration:
 
 Set the first switch's hostname: `hostname Yonder-MLS` after getting to the configure terminal
  - Enable routing with `ip routing`
- - Set up vlan 400: `int vlan 400` > `name clinic`
- - vlan 410: `int vlan 410` > `name admin`
+ - Set up vlan 400: `vlan 400` > `name clinic`
+ - vlan 410: `vlan 410` > `name admin`
 
 Set the following ip addresses for each vlan:
  - `int vlan 400` > `ip address 192.168.40.1 255.255.255.0`
