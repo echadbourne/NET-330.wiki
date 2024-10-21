@@ -106,11 +106,11 @@ Link State
 Relatively easy on Cisco
 
 1. Create an OSPF instance: the process ID specific to that router
- - - `#(config) router ospf [instance_number]` (usually just one)
- - - Do not confuse "instance" and "area"
- - - - Instance: A router can have multple OSPF processes running. Imagine a router connecting two totally different organizations and configuring OSPF for both
- - - - Area: Must be the same among all routers that need to share info within a particular instance
+   - `#(config) router ospf [instance_number]` (usually just one)
+   - Do not confuse "instance" and "area"
+     - Instance: A router can have multple OSPF processes running. Imagine a router connecting two totally different organizations and configuring OSPF for both
+     - Area: Must be the same among all routers that need to share info within a particular instance
 
 2. Add all of the directly connected networks on that router
- - - Network address with wildcard mask and area #
- - - `#(config-router) network 192.168.3.0 0.0.0.255 area 0`
+   - Network address with wildcard mask and area #
+   - `#(config-router) network 192.168.3.0 0.0.0.255 area 0`
