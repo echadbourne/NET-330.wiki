@@ -21,4 +21,5 @@ Class Notes:
  - [[Internetworking Hierarchical Model|Notes4:InternetworkingHierarchicalModel]]
  - [[DNS|Notes5:DNS]]
  - [[NAT|Notes6:NAT]]
+ - [[OSPF and Interior Routing|Notes8:InteriorRoutingandOSPF]]
  - [[Midterm Prep|Notes6:2QuizPrep]]
