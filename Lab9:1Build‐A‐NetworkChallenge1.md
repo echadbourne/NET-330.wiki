@@ -18,6 +18,9 @@ Set up interfaces
 
 Turn them each on with `no shut`
 
+Configure ospf
+
+
 ## MTL-Router
 
 config interfaces
