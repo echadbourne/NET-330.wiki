@@ -1,0 +1,16 @@
+## Multilayer Switch
+
+Set up the VLAN database:
+ - `(config)#vlan 5` > `users`
+ - `(config)#vlan 6` > `DC`
+
+Set up the interfaces for each vlan
+ - `(config)#int vlan 5` > `ip address 172.16.5.1 255.255.255.0`
+ - `(config)#int vlan 6` > `ip address 172.16.6.1 255.255.255.0`
+ - `(config)#int vlan 10` > `ip address 172.16.10.2 255.255.255.0`
+
+## BTV Router
+
+Set up interfaces
+ - `(config)#int vlan 10` > `ip address 172.16.10.1 255.255.255.0`
+ - `(config)#int fa
