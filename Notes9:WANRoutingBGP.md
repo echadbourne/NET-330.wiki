@@ -102,3 +102,5 @@ A basic configuration of BGP is pretty simple
  - Configuring redistribution of OSPF on border router
  - To advertise networks shared through OSPF - the following command must be included in BGP config
    - `redistribute ospf *instance_number*`
+
+> with bgp the network between routers can only live on one AS number
