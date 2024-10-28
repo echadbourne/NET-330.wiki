@@ -17,3 +17,11 @@ Set up interfaces
  - `(config)#int serial 0/1/0` > `ip address 172.16.0.1 255.255.255.252`
 
 Turn them each on with `no shut`
+
+## MTL-Router
+
+config interfaces
+ - `(config)#int se 0/1/0` > `ip address 172.16.0.2 255.255.255.252`
+ - `(config)#int fa0/0` > `ip address 172.16.20.1 255.255.255.0`
+
+Turn them each on with `no shut`
