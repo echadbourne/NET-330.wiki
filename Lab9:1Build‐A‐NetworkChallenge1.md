@@ -11,11 +11,8 @@ Set up the interfaces for each vlan
 
 ## BTV Router
 
-Set up vlan
- - `(config)#vlan 10 name DC`
-
 Set up interfaces
- - `(config)#int vlan 10` > `ip address 172.16.10.1 255.255.255.0`
+ - `(config)#int fa 0/0` > `ip address 172.16.10.1 255.255.255.0`
  - `(config)#int fa 0/1` > `ip address 192.168.2.2 255.255.255.252`
  - `(config)#int serial 0/1/0` > `ip address 172.16.0.1 255.255.255.252`
 
