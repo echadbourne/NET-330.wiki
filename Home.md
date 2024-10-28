@@ -22,4 +22,5 @@ Class Notes:
  - [[DNS|Notes5:DNS]]
  - [[NAT|Notes6:NAT]]
  - [[OSPF and Interior Routing|Notes8:InteriorRoutingandOSPF]]
+ - [[BGP and External Routing|Notes9:WANRoutingBGP]]
  - [[Midterm Prep|Notes6:2QuizPrep]]
