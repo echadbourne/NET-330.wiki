@@ -19,7 +19,9 @@ Set up interfaces
 Turn them each on with `no shut`
 
 Configure ospf
-
+ - `(config)#router ospf 1`
+ - `(config-router)#network 172.16.10.0 0.0.0.255 area 0`
+ - `(config-router)#network 172.16.0.0 0.0.0.3 area 0`
 
 ## MTL-Router
 
