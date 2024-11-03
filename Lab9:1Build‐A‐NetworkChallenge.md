@@ -45,3 +45,8 @@ Configure OSPF
  - `(config)#router ospf 1
  - `(config-router)#network 172.16.0.0 0.0.0.3 area 0`
  - `(config-router)#network 172.16.20.0 0.0.0.255 area 0`
+
+# Challenge 2
+
+Set the default route on BTV router to the ISP:
+ - `(config) ip route 0.0.0.0 0.0.0.0 192.168.2.1`
