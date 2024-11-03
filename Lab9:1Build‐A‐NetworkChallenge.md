@@ -50,3 +50,6 @@ Configure OSPF
 
 Set the default route on BTV router to the ISP:
  - `(config) ip route 0.0.0.0 0.0.0.0 192.168.2.1`
+
+Send this default route to other routers in the area:
+ - `(config)#router ospf 1 > default-information originate`
