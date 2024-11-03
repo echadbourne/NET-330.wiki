@@ -9,6 +9,8 @@ Set up the interfaces for each vlan
  - `(config)#int vlan 6` > `ip address 172.16.6.1 255.255.255.0`
  - `(config)#int vlan 10` > `ip address 172.16.10.2 255.255.255.0`
 
+**Add notes later for setting up routing and advertising all the networks**
+
 ## BTV Router
 
 Set up interfaces
@@ -23,6 +25,8 @@ Configure ospf
  - `(config-router)#network 172.16.10.0 0.0.0.255 area 0`
  - `(config-router)#network 172.16.0.0 0.0.0.3 area 0`
 
+**Add OSPF Config**
+
 ## MTL-Router
 
 config interfaces
@@ -30,3 +34,5 @@ config interfaces
  - `(config)#int fa0/0` > `ip address 172.16.20.1 255.255.255.0`
 
 Turn them each on with `no shut`
+
+**Add OSPF Config**
