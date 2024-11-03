@@ -54,20 +54,68 @@ Set the default route on BTV router to the ISP:
  - `(config) ip route 0.0.0.0 0.0.0.0 192.168.2.1`
 
 Send this default route to other routers in the area:
- - `(config)#router ospf 1 > default-information originate`
+ - `(config)#router ospf 1` > `default-information originate`
 
 Set up BGP
  - `(config)#router bgp 3033`
- - `(config-router)#neighbor 192.168.2.1 remote-as 1010
+ - `(config-router)#neighbor 192.168.2.1 remote-as 1010`
  - `(config-router)#redistribute ospf 1
+
+![image](https://github.com/user-attachments/assets/d3e809e1-7cb2-48fe-9a4c-40dd1ee211c1)
 
 ## Vermont ISP Router
 
 Configure Interfaces:
  - `int fa 0/0` > `ip address 192.168.2.1 255.255.255.252`
- - `int fa 0/1` > 'ip address 192.168.1.1 255.255.255.252`
+ - `int fa 0/1` > `ip address 192.168.1.1 255.255.255.252`
 
 Configure bgp:
  - `(config)#router bgp 1010`
  - `(config-router)#neighbor 192.168.1.2 remote-as 2054`
  - `(config-router)#neighbor 192.168.2.2 remote-as 3033`
+
+![image](https://github.com/user-attachments/assets/ddf2bf8c-056a-46ac-8d09-0b138770cd6a)
+
+## Pacific ISP Router
+
+Configure Interfaces
+ - `int fa 0/0` > `ip address 192.168.1.2 255.255.255.252`
+ - `int fa 0/1` > `ip address 192.168.3.1 255.255.255.252`
+ - `int se 0/1/0` > `ip address 192.168.4.1 255.255.255.252`
+
+Configure BGP
+ - `(config)#router bgp 2054`
+ - `(config-router)#neighbor 192.168.1.1 remote-as 1010`
+ - `(config-router)#neighbor 192.168.4.2 remote-as 5132`
+ - `(config-router)#neighbor 192.168.3.2 remote-as 34908`
+
+![image](https://github.com/user-attachments/assets/270b0de2-19aa-4191-af66-2215d139273e)
+
+## PARTNER Router
+
+Configure Interfaces
+ - `int fa 0/0` > `ip address 192.168.3.2 255.255.255.252`
+ - `int fa 0/1` > `ip address 10.15.6.1 255.255.255.0`
+
+Configure BGP
+ - `(config)#router bgp 34908`
+ - `(config-router)#neighbor 192.168.3.1 remote-as 2054`
+ - `(config-router)#network 10.15.6.0 mask 255.255.255.0`
+
+> Configure the neighbor then advertise the other network connected to you
+
+![image](https://github.com/user-attachments/assets/90b62ec0-16ba-4ebc-bfb0-64b24b451372)
+
+## CUSTOMER Router
+
+Configure Interfaces
+ - `int fa 0/0` > `ip address 10.200.24.1 255.255.255.0`
+ - `int se 0/1/0` > `ip address 192.168.4.2 255.255.255.252`
+
+Configure BGP
+ - `(config)#router bgp 5132`
+ - `(config-router)#neighbor 192.168.4.1 remote-as 2054`
+ - `(config-router)#network 10.200.24.0 mask 255.255.255.0`
+
+![image](https://github.com/user-attachments/assets/f177e0e6-6a2f-4607-9f5d-e1130378c64f)
+
