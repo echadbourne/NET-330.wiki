@@ -56,6 +56,11 @@ Set the default route on BTV router to the ISP:
 Send this default route to other routers in the area:
  - `(config)#router ospf 1 > default-information originate`
 
+Set up BGP
+ - `(config)#router bgp 3033`
+ - `(config-router)#neighbor 192.168.2.1 remote-as 1010
+ - `(config-router)#redistribute ospf 1
+
 ## Vermont ISP Router
 
 Configure Interfaces:
@@ -64,5 +69,5 @@ Configure Interfaces:
 
 Configure bgp:
  - `(config)#router bgp 1010`
- - `neighbor 192.168.1.2 remote-as 2054`
- - `redistribute ospf 1`
+ - `(config-router)#neighbor 192.168.1.2 remote-as 2054`
+ - `(config-router)#neighbor 192.168.2.2 remote-as 3033`
