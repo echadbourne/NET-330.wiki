@@ -1,3 +1,4 @@
+# Challenge 1
 ## Multilayer Switch
 
 Set up the VLAN database:
@@ -9,7 +10,13 @@ Set up the interfaces for each vlan
  - `(config)#int vlan 6` > `ip address 172.16.6.1 255.255.255.0`
  - `(config)#int vlan 10` > `ip address 172.16.10.2 255.255.255.0`
 
-**Add notes later for setting up routing and advertising all the networks**
+Set up routing with `ip route` and configure OSPF:
+ - `(config)#router ospf 1`
+ - `(config-router)#network 172.16.5.0 0.0.0.255 area 0`
+ - `(config-router)#network 172.16.6.0 0.0.0.255 area 0`
+ - `(config-router)#network 172.16.10.0 0.0.0.255 area 0`
+
+> When I had trouble with this it was because I forgot to advertise ALL the networks directly attached to a router
 
 ## BTV Router
 
@@ -24,8 +31,7 @@ Configure ospf
  - `(config)#router ospf 1`
  - `(config-router)#network 172.16.10.0 0.0.0.255 area 0`
  - `(config-router)#network 172.16.0.0 0.0.0.3 area 0`
-
-**Add OSPF Config**
+ - `(config-router)#network 172.16.2.0 0.0.0.3 area 0`
 
 ## MTL-Router
 
@@ -35,4 +41,7 @@ config interfaces
 
 Turn them each on with `no shut`
 
-**Add OSPF Config**
+Configure OSPF
+ - `(config)#router ospf 1
+ - `(config-router)#network 172.16.0.0 0.0.0.3 area 0`
+ - `(config-router)#network 172.16.20.0 0.0.0.255 area 0`
