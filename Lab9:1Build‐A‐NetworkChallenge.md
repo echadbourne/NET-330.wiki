@@ -48,8 +48,21 @@ Configure OSPF
 
 # Challenge 2
 
+## BTV Router
+
 Set the default route on BTV router to the ISP:
  - `(config) ip route 0.0.0.0 0.0.0.0 192.168.2.1`
 
 Send this default route to other routers in the area:
  - `(config)#router ospf 1 > default-information originate`
+
+## Vermont ISP Router
+
+Configure Interfaces:
+ - `int fa 0/0` > `ip address 192.168.2.1 255.255.255.252`
+ - `int fa 0/1` > 'ip address 192.168.1.1 255.255.255.252`
+
+Configure bgp:
+ - `(config)#router bgp 1010`
+ - `neighbor 192.168.1.2 remote-as 2054`
+ - `redistribute ospf 1`
