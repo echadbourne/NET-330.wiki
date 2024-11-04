@@ -9,3 +9,7 @@
 ![image](https://github.com/user-attachments/assets/09148d0d-2d58-44e1-b150-0a01e28b92fd)
 
 ![image](https://github.com/user-attachments/assets/0726caeb-6b66-4b45-842d-cf1981409123)
+
+Deleting an Access List
+
+![image](https://github.com/user-attachments/assets/72672c93-d2ad-41a9-8223-bdf9d904bd61)
