@@ -6,11 +6,8 @@
 
 ![image](https://github.com/user-attachments/assets/5099ef2e-5bf1-44e8-add4-b88e0f61236f)
 
-![image](https://github.com/user-attachments/assets/ebccf7a1-df91-4296-b5a6-8c30fb72c06f)
+![image](https://github.com/user-attachments/assets/5d4d7d95-594d-438b-a07a-f71fde50bcbf)
 
-![image](https://github.com/user-attachments/assets/1bef89c4-72ee-4175-8106-c55aa7923ea4)
-
-![image](https://github.com/user-attachments/assets/f45bc1f9-0d08-4e63-a353-10bf48353cc0)
 
 
 Deleting an Access List
