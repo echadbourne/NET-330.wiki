@@ -18,11 +18,11 @@ Ping test
 
 ![image](https://github.com/user-attachments/assets/5099ef2e-5bf1-44e8-add4-b88e0f61236f)
 
-Next is my attempt at the rules for the optional objectives. As you can see, the Deny2Fileserver one works, but I could not get either of the service related ones to work properly, as they aren't detecting any matches (and yes, I tested this, and it did not work as anticipated)
+Next is the Deny2Fileserver and Web2Webserver rules. Basically I just specified the one protocol I wanted to get through for the web server, and denied the file server access to the ISP
 
-> I do understand that there is a blanket deny any at the bottom of these rules, but it didn't seem to be activating. Which is why there is an extra deny there. I feel like this should work, but it doesn't, and I don't know what else to try, so that's all I have.
+> I do understand that there is a blanket deny any at the bottom of these rules, but I had some trouble with that so I added more. Turns out the issue wasn't related, so it was unnecessary.
 
-![image](https://github.com/user-attachments/assets/5d4d7d95-594d-438b-a07a-f71fde50bcbf)
+![image](https://github.com/user-attachments/assets/5602302e-c640-4f64-a0c0-16f3dfdd4517)
 
 Deleting an Access List
 
