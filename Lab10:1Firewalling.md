@@ -24,6 +24,8 @@ Next is the Deny2Fileserver and Web2Webserver rules. Basically I just specified 
 
 ![image](https://github.com/user-attachments/assets/5602302e-c640-4f64-a0c0-16f3dfdd4517)
 
+> Side note, I don't like how cisco packet tracer shows the interface connections in the overall topology. I was applying rules to the wrong interface. And apparently you can only have one access list active at a time.
+
 Deleting an Access List
 
 ![image](https://github.com/user-attachments/assets/72672c93-d2ad-41a9-8223-bdf9d904bd61)
