@@ -7,3 +7,8 @@
 ![image](https://github.com/user-attachments/assets/a3c92c7a-e86c-4419-a5d9-f9126ee77669)
 
 ![image](https://github.com/user-attachments/assets/0a43d61b-075b-49ab-aa89-6080c529d1a5)
+
+> This next part did not work. We were supposed to assign an address to each of the routers on the VTEL network via autoconfig, but apparently that has some problems in cisco packet tracer, and I could not get it to work, so I had to assign the addresses manually. No matter what I did, there was only a link local address. Heres how the champlain router looks:
+
+![image](https://github.com/user-attachments/assets/4c697812-d7c0-4981-a903-716e11271080)
+
