@@ -16,7 +16,11 @@
 > 
 > 
 ![image](https://github.com/user-attachments/assets/3f05d980-2c38-4cde-a175-96aaf3de37c8)
-> I do not know why one worked and the other didn't but I'm just gonna leave it
+> I do not know why one worked and the other didn't but I'm just gonna leave it. A ping to the address I assigned the champlain router works:
+> 
+> 
+![image](https://github.com/user-attachments/assets/c4288d92-55a0-4994-9ffc-af7beaec5cfc)
+
 
 
 
