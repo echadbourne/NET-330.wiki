@@ -9,6 +9,15 @@
 ![image](https://github.com/user-attachments/assets/0a43d61b-075b-49ab-aa89-6080c529d1a5)
 
 > This next part did not work. We were supposed to assign an address to each of the routers on the VTEL network via autoconfig, but apparently that has some problems in cisco packet tracer, and I could not get it to work, so I had to assign the addresses manually. No matter what I did, there was only a link local address. Heres how the champlain router looks:
+> 
+> ![image](https://github.com/user-attachments/assets/4c697812-d7c0-4981-a903-716e11271080)
+> 
+> Apparently it sorta worked for the Middlebury router because this is how that address table looks:
+> 
+> 
+![image](https://github.com/user-attachments/assets/3f05d980-2c38-4cde-a175-96aaf3de37c8)
+> I do not know why one worked and the other didn't but I'm just gonna leave it
 
-![image](https://github.com/user-attachments/assets/4c697812-d7c0-4981-a903-716e11271080)
+
+
 
