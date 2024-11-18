@@ -14,4 +14,7 @@ Bind the map to an interface
 
 ![{C4CED18E-26FF-4012-A2AC-ED45B782F3F5}](https://github.com/user-attachments/assets/cc399138-23b2-4a2a-b52c-ca45dd4f4268)
 
+The same configuration done on the middlebury router, in full:
+
+![{B8D64DC6-8E33-447D-B65A-0698247EF7E2}](https://github.com/user-attachments/assets/36923efb-550e-45d2-bc20-841d3d71ecb4)
 
