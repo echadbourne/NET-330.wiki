@@ -1,4 +1,4 @@
-TCP/IP Security
+## TCP/IP Security
 
 How can we protect data and/or packets?
  - TLS/SSL
@@ -61,7 +61,7 @@ The IPSEC matrix
 
 ![{DE794BE2-C874-44BA-828F-BFA1D26D7B84}](https://github.com/user-attachments/assets/6668f5df-d7fa-4bb0-9a71-a575070df3bb)
 
-Headers in different modes
+## Headers in different modes
 
 ![{D55E2E65-E84E-4013-9104-5988BCA19A03}](https://github.com/user-attachments/assets/7f5078f2-e36a-4bc3-bc2e-b9a27bff10de)
 
