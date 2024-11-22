@@ -13,7 +13,7 @@ Labs:
  - [[Lab 6-3 NAT and PAT|Lab6:3NATandPAT]]
  - [[Lab 7-1 Hardware Review|Lab7:HardwareReview]]
  - [[Lab 8-1 OSPF|Lab8:1OSPFClassHardwareLab]]
- - [[Lab 9-1 BGP|Lab9:1Build-A-NetworkChallenge]]
+ - [[Lab 9-1 BGP|Lab9:1Build‐A‐NetworkChallenge]]
  - [[Lab 10-1 Firewalling|Lab10:1Firewalling]]
 
 Class Notes:
