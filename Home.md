@@ -15,6 +15,7 @@ Labs:
  - [[Lab 8-1 OSPF|Lab8:1OSPFClassHardwareLab]]
  - [[Lab 9-1 BGP|Lab9:1Build‐A‐NetworkChallenge]]
  - [[Lab 10-1 Firewalling|Lab10:1Firewalling]]
+ - [[Lab 11-1 IPv6|Lab11:1IPv6]]
 
 Class Notes:
  - [[First day notes|Notes1:1FirstDayReview]]
@@ -25,4 +26,11 @@ Class Notes:
  - [[NAT|Notes6:NAT]]
  - [[OSPF and Interior Routing|Notes8:InteriorRoutingandOSPF]]
  - [[BGP and External Routing|Notes9:WANRoutingBGP]]
+ - [[Network Zoning|Notes10:1NetworkZoning]]
+ - [[IPv6|Notes11:1IPv6]]
+ - [[IPSEC and VPNs|Notes12:1IPSECandVPNs]]
+ - [[Server Load Balancing|Notes13:1ServerLoadBalancing]]
+
+Quize Prep
  - [[Midterm Prep|Notes6:2QuizPrep]]
+ - [[Quiz 2|Quiz2:Notes]]
