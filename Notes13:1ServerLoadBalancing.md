@@ -79,6 +79,8 @@ Why?
 
 ![{7D1071C0-AC16-490C-B309-79F144832A88}](https://github.com/user-attachments/assets/511c3d55-ff90-4e0c-a166-f0bca40dad81)
 
+One of the primary load balancing methods used in DoS protection
+
 ## SLB and Security
 
 Zoning
