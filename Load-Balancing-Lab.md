@@ -6,3 +6,7 @@ I downloaded each of the VMs, fired up the centos ones, and gave them IP address
 
 I then started the httpd service on both of them with `sudo systemctl start httpd`
 
+For the haproxy server, I started it, ran `dhclient` to get it an ip address, pinged the other servers, and then edited the /etc/haproxy/haproxy.cfg file to say the following:
+
+![{ED22445F-4215-4B70-9E6F-CDD85F36BF96}](https://github.com/user-attachments/assets/59b1a36d-c047-41be-8d2d-99551f0ff733)
+
