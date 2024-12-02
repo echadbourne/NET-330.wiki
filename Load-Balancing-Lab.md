@@ -10,3 +10,10 @@ For the haproxy server, I started it, ran `dhclient` to get it an ip address, pi
 
 ![{ED22445F-4215-4B70-9E6F-CDD85F36BF96}](https://github.com/user-attachments/assets/59b1a36d-c047-41be-8d2d-99551f0ff733)
 
+I then restarted the service, and went to the ip address of the load balancer, and each of my servers were showing there
+
+![{BF4C8FDA-016D-4668-B0C7-5B3CA5BC67F5}](https://github.com/user-attachments/assets/dafb00c3-a750-460a-9e17-37998f37e094)
+
+![{5B2A8986-39D3-4613-9A0D-43FBBB79EC9E}](https://github.com/user-attachments/assets/0b804da6-f7c3-46b9-a500-d963c94191b9)
+
+![{480299FF-ED4D-4513-906B-CDEB8FCB15D1}](https://github.com/user-attachments/assets/8720ee60-683e-4c7c-8d30-7fef4262cf8a)
