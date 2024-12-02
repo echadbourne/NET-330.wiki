@@ -48,3 +48,4 @@ Change the port in haproxy
 
 ![{4AD02038-20F2-4899-ACE3-81F7E41250CD}](https://github.com/user-attachments/assets/21e1b591-7589-46ff-8092-9f392d5411b4)
 
+On the servers allow port 8008 with `firewall-cmd --add-port=8008/tcp`
