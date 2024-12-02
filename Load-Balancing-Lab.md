@@ -17,3 +17,10 @@ I then restarted the service, and went to the ip address of the load balancer, a
 ![{5B2A8986-39D3-4613-9A0D-43FBBB79EC9E}](https://github.com/user-attachments/assets/0b804da6-f7c3-46b9-a500-d963c94191b9)
 
 ![{480299FF-ED4D-4513-906B-CDEB8FCB15D1}](https://github.com/user-attachments/assets/8720ee60-683e-4c7c-8d30-7fef4262cf8a)
+
+## Logging
+
+In /etc/rsyslog.conf I made the following changes:
+
+![image](https://github.com/user-attachments/assets/f1cdaf1b-c018-44a9-b7f9-dd2134072a69)
+
