@@ -28,3 +28,23 @@ I also restarted haproxy, and did a `tail -f /var/log/haproxy.log` to see the se
 
 ![{385EB432-7E88-40F5-A232-0EEDDCF78A79}](https://github.com/user-attachments/assets/113cace9-0480-4bce-ac15-5a8f36bdbed6)
 
+## Health Checks
+
+Go to the /etc/haproxy/haproxy.cfg
+
+Add check after the server definitions 
+
+![{AAD2CC8F-015D-46B3-8257-AB0ADCEAF505}](https://github.com/user-attachments/assets/0d378f16-9aa9-4287-9ecb-2f9c4e72102d)
+
+Watch the logs and turn things on and off - both the server, and the service
+
+![{A1BB6302-37B8-4C39-A6C6-4F8E6FBB3231}](https://github.com/user-attachments/assets/f9f2c833-fde0-4aa4-a7d2-ed379c2fc392)
+
+## Additional Configurations
+
+Go to /etc/httpd/conf/httpd.conf on each of the servers and change the listening port to 8008
+
+Change the port in haproxy
+
+![{4AD02038-20F2-4899-ACE3-81F7E41250CD}](https://github.com/user-attachments/assets/21e1b591-7589-46ff-8092-9f392d5411b4)
+
