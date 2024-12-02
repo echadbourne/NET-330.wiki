@@ -98,6 +98,8 @@ SSL/TLS offload
  - Many load balancers provide SSL/TLS "offload"
  - The LB device handles the cryptographic functions and then communicates to the backend servers without encryption
 
+*The device will have dedicates chips for key exchange and session establishing*
+
 Why?
  - SSL/TLS can be processor intensive
  - Allows server to focus on their primary services
