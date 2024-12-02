@@ -24,3 +24,7 @@ In /etc/rsyslog.conf I made the following changes:
 
 ![image](https://github.com/user-attachments/assets/f1cdaf1b-c018-44a9-b7f9-dd2134072a69)
 
+I also restarted haproxy, and did a `tail -f /var/log/haproxy.log` to see the server connections. Here are the logs:
+
+![{385EB432-7E88-40F5-A232-0EEDDCF78A79}](https://github.com/user-attachments/assets/113cace9-0480-4bce-ac15-5a8f36bdbed6)
+
