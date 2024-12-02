@@ -52,3 +52,13 @@ On the servers allow port 8008 with `firewall-cmd --add-port=8008/tcp`
 
 Restart both httpd on both servers and haproxy
 
+Add a line to do a HEAD check on a certain url (note, the host field is required but is not used in this case and does not need to be the server its checking)
+
+![{A0BEADEE-5FA6-4C35-A43D-53F8BC8959FF}](https://github.com/user-attachments/assets/5a1441b5-1595-4f34-a648-d92e1a231432)
+
+restart haproxy
+
+Layer 7 down and up log
+
+![{B70B395C-DE9F-4443-BFFC-73885ECC6A12}](https://github.com/user-attachments/assets/ad1d4421-17fa-40ea-9099-e678110cb6d6)
+
